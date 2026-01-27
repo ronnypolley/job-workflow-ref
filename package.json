@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/ronnypolley/job-workflow-ref#readme",
   "dependencies": {
-    "@actions/core": "^1.11.1",
+    "@actions/core": "^2.0.3",
     "jsonwebtoken": "^9.0.2"
   }
 }
